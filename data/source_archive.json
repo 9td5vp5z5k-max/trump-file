@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:20:11.015645+00:00",
+  "generatedAt": "2026-12-01T03:55:40.037962+00:00",
   "count": 1340,
   "records": [
     {
@@ -13838,26 +13838,6 @@
       "datePrecision": "month"
     },
     {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/temporary-suspension-of-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-alcoholic-beverages-dairy-and-motor-vehicles",
-      "date": "2026-08-01",
-      "title": "Temporary Suspension of Additional Duties to Offset Canadian Discrimination Against the Commerce of the United States with Respect to Alcoholic Beverages, Dairy, and Motor Vehicles",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/08/temporary-suspension-of-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-alcoholic-beverages-dairy-and-motor-vehicles/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/national-security-presidential-memorandum-nspm-17",
-      "date": "2026-08-01",
-      "title": "The National Space Transportation Policy",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/08/national-security-presidential-memorandum-nspm-17/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
       "key": "fr:2026-16312",
       "date": "2026-08-03",
       "publicationDate": "2026-08-10",
@@ -15179,6 +15159,26 @@
       "date": "2026-11-01",
       "title": "NATIONAL ADOPTION MONTH, 2026",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/11/national-adoption-month-2026/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999",
+      "date": "2026-11-01",
+      "title": "Nominations Sent to the Senate",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060",
+      "date": "2026-11-01",
+      "title": "Nominations Sent to the Senate",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
