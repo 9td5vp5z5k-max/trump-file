@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T03:55:40.037962+00:00",
-  "count": 1340,
+  "generatedAt": "2026-12-02T11:51:01.871985+00:00",
+  "count": 1345,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -13838,6 +13838,26 @@
       "datePrecision": "month"
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/temporary-suspension-of-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-alcoholic-beverages-dairy-and-motor-vehicles",
+      "date": "2026-08-01",
+      "title": "Temporary Suspension of Additional Duties to Offset Canadian Discrimination Against the Commerce of the United States with Respect to Alcoholic Beverages, Dairy, and Motor Vehicles",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/08/temporary-suspension-of-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-alcoholic-beverages-dairy-and-motor-vehicles/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/national-security-presidential-memorandum-nspm-17",
+      "date": "2026-08-01",
+      "title": "The National Space Transportation Policy",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/08/national-security-presidential-memorandum-nspm-17/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "fr:2026-16312",
       "date": "2026-08-03",
       "publicationDate": "2026-08-10",
@@ -15405,6 +15425,32 @@
       "proclamationNumber": "11082"
     },
     {
+      "key": "fr:2026-24498",
+      "date": "2026-11-20",
+      "publicationDate": "2026-12-02",
+      "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "determination",
+      "documentNumber": "2026-24498",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null
+    },
+    {
+      "key": "fr:2026-24499",
+      "date": "2026-11-20",
+      "publicationDate": "2026-12-02",
+      "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "determination",
+      "documentNumber": "2026-24499",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null
+    },
+    {
       "key": "fr:2026-24114",
       "date": "2026-11-20",
       "publicationDate": "2026-11-25",
@@ -15429,6 +15475,19 @@
       "documentNumber": "2026-24236",
       "executiveOrderNumber": null,
       "proclamationNumber": null
+    },
+    {
+      "key": "fr:2026-24500",
+      "date": "2026-11-24",
+      "publicationDate": "2026-12-02",
+      "title": "Thanksgiving Day, 2026",
+      "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "proclamation",
+      "documentNumber": "2026-24500",
+      "executiveOrderNumber": null,
+      "proclamationNumber": "11083"
     }
   ],
   "errors": [],
