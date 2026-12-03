@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T11:51:01.871985+00:00",
-  "count": 1345,
+  "generatedAt": "2026-12-03T15:55:36.558459+00:00",
+  "count": 1347,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -15488,6 +15488,32 @@
       "documentNumber": "2026-24500",
       "executiveOrderNumber": null,
       "proclamationNumber": "11083"
+    },
+    {
+      "key": "fr:2026-24614",
+      "date": "2026-11-30",
+      "publicationDate": "2026-12-03",
+      "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "notice",
+      "documentNumber": "2026-24614",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null
+    },
+    {
+      "key": "fr:2026-24615",
+      "date": "2026-11-30",
+      "publicationDate": "2026-12-03",
+      "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "notice",
+      "documentNumber": "2026-24615",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null
     }
   ],
   "errors": [],

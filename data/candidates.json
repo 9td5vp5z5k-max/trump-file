@@ -1,5 +1,5 @@
 {
-  "lastDiscoveryRun": "2026-12-02T11:51:01.871985+00:00",
+  "lastDiscoveryRun": "2026-12-03T15:55:36.558459+00:00",
   "candidates": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries",
@@ -18204,9 +18204,39 @@
       "proclamationNumber": "11083",
       "status": "candidate",
       "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "fr:2026-24614",
+      "date": "2026-11-30",
+      "publicationDate": "2026-12-03",
+      "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "notice",
+      "documentNumber": "2026-24614",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null,
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "fr:2026-24615",
+      "date": "2026-11-30",
+      "publicationDate": "2026-12-03",
+      "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+      "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "notice",
+      "documentNumber": "2026-24615",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null,
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
     }
   ],
-  "sourceArchiveCount": 1345,
-  "newCandidatesThisRun": 3,
+  "sourceArchiveCount": 1347,
+  "newCandidatesThisRun": 2,
   "lastErrors": []
 }
