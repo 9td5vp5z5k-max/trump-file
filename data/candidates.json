@@ -1,5 +1,5 @@
 {
-  "lastDiscoveryRun": "2026-12-03T15:55:36.558459+00:00",
+  "lastDiscoveryRun": "2026-12-04T21:30:36.487732+00:00",
   "candidates": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries",
@@ -18234,9 +18234,21 @@
       "proclamationNumber": null,
       "status": "candidate",
       "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6",
+      "date": "2026-12-01",
+      "title": "Nominations Sent to the Senate",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month",
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
     }
   ],
-  "sourceArchiveCount": 1347,
-  "newCandidatesThisRun": 2,
+  "sourceArchiveCount": 1121,
+  "newCandidatesThisRun": 1,
   "lastErrors": []
 }
