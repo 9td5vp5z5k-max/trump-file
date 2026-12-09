@@ -1,5 +1,5 @@
 {
-  "lastDiscoveryRun": "2026-12-08T03:01:20.104767+00:00",
+  "lastDiscoveryRun": "2026-12-09T00:08:20.593665+00:00",
   "candidates": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries",
@@ -18270,9 +18270,39 @@
       "datePrecision": "month",
       "status": "candidate",
       "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "fr:2026-24970",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-08",
+      "title": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "determination",
+      "documentNumber": "2026-24970",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null,
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "fr:2026-24997",
+      "date": "2026-12-02",
+      "publicationDate": "2026-12-08",
+      "title": "Granting Pardon to Joe Louis",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "proclamation",
+      "documentNumber": "2026-24997",
+      "executiveOrderNumber": null,
+      "proclamationNumber": "11084",
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
     }
   ],
-  "sourceArchiveCount": 1350,
-  "newCandidatesThisRun": 0,
+  "sourceArchiveCount": 1352,
+  "newCandidatesThisRun": 2,
   "lastErrors": []
 }

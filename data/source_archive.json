@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T03:01:20.104767+00:00",
-  "count": 1350,
+  "generatedAt": "2026-12-09T00:08:20.593665+00:00",
+  "count": 1352,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -15536,6 +15536,19 @@
       "datePrecision": "month"
     },
     {
+      "key": "fr:2026-24970",
+      "date": "2026-12-01",
+      "publicationDate": "2026-12-08",
+      "title": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "determination",
+      "documentNumber": "2026-24970",
+      "executiveOrderNumber": null,
+      "proclamationNumber": null
+    },
+    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
       "date": "2026-12-01",
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
@@ -15544,6 +15557,19 @@
       "sourceTier": "primary",
       "kind": "presidential_action",
       "datePrecision": "month"
+    },
+    {
+      "key": "fr:2026-24997",
+      "date": "2026-12-02",
+      "publicationDate": "2026-12-08",
+      "title": "Granting Pardon to Joe Louis",
+      "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "proclamation",
+      "documentNumber": "2026-24997",
+      "executiveOrderNumber": null,
+      "proclamationNumber": "11084"
     }
   ],
   "errors": [],
