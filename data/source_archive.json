@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T00:08:20.593665+00:00",
-  "count": 1352,
+  "generatedAt": "2026-12-10T04:16:26.964434+00:00",
+  "count": 1354,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -13768,16 +13768,6 @@
       "datePrecision": "month"
     },
     {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/further-ensuring-affordable-beef-for-the-american-consumer",
-      "date": "2026-08-01",
-      "title": "Further Ensuring Affordable Beef for the American Consumer",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/08/further-ensuring-affordable-beef-for-the-american-consumer/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/honoring-the-american-history-of-the-great-lakes-and-renaming-lake-ontario-as-lake-america-3a36",
       "date": "2026-08-01",
       "title": "Honoring the American History of the Great Lakes and Renaming Lake Ontario as Lake America",
@@ -15549,6 +15539,16 @@
       "proclamationNumber": null
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
+      "date": "2026-12-01",
+      "title": "Providing An Order Of Succession Within The Department of Justice",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c",
       "date": "2026-12-01",
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
@@ -15570,6 +15570,32 @@
       "documentNumber": "2026-24997",
       "executiveOrderNumber": null,
       "proclamationNumber": "11084"
+    },
+    {
+      "key": "fr:2026-25041",
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-09",
+      "title": "National Pearl Harbor Remembrance Day, 2026",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "proclamation",
+      "documentNumber": "2026-25041",
+      "executiveOrderNumber": null,
+      "proclamationNumber": "11085"
+    },
+    {
+      "key": "fr:2026-25042",
+      "date": "2026-12-04",
+      "publicationDate": "2026-12-09",
+      "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
+      "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "executive_order",
+      "documentNumber": "2026-25042",
+      "executiveOrderNumber": "14440",
+      "proclamationNumber": null
     }
   ],
   "errors": [],
