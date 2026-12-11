@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T04:16:26.964434+00:00",
-  "count": 1354,
+  "generatedAt": "2026-12-11T06:38:24.191969+00:00",
+  "count": 1357,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -13768,6 +13768,16 @@
       "datePrecision": "month"
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/further-ensuring-affordable-beef-for-the-american-consumer",
+      "date": "2026-08-01",
+      "title": "Further Ensuring Affordable Beef for the American Consumer",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/08/further-ensuring-affordable-beef-for-the-american-consumer/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/08/honoring-the-american-history-of-the-great-lakes-and-renaming-lake-ontario-as-lake-america-3a36",
       "date": "2026-08-01",
       "title": "Honoring the American History of the Great Lakes and Renaming Lake Ontario as Lake America",
@@ -15506,6 +15516,16 @@
       "proclamationNumber": null
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime",
+      "date": "2026-12-01",
+      "title": "Establishing the National Compact to Defeat Violent Crime",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026",
       "date": "2026-12-01",
       "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
@@ -15537,6 +15557,16 @@
       "documentNumber": "2026-24970",
       "executiveOrderNumber": null,
       "proclamationNumber": null
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism",
+      "date": "2026-12-01",
+      "title": "Protecting Americans from Foreign Extremism",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
     },
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice",
