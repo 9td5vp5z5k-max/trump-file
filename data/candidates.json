@@ -1,5 +1,5 @@
 {
-  "lastDiscoveryRun": "2026-12-12T06:35:18.096520+00:00",
+  "lastDiscoveryRun": "2026-12-13T05:15:34.932998+00:00",
   "candidates": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries",
@@ -18402,9 +18402,24 @@
       "datePrecision": "month",
       "status": "candidate",
       "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "fr:2026-25444",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-14",
+      "title": "Providing an Order of Succession Within the Department of Justice",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "executive_order",
+      "documentNumber": "2026-25444",
+      "executiveOrderNumber": "14441",
+      "proclamationNumber": null,
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
     }
   ],
-  "sourceArchiveCount": 1357,
-  "newCandidatesThisRun": 3,
+  "sourceArchiveCount": 1361,
+  "newCandidatesThisRun": 1,
   "lastErrors": []
 }
