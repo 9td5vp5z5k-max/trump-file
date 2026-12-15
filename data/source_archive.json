@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T04:26:18.067692+00:00",
-  "count": 1361,
+  "generatedAt": "2026-12-15T10:51:34.803321+00:00",
+  "count": 1362,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -15655,6 +15655,19 @@
       "kind": "executive_order",
       "documentNumber": "2026-25042",
       "executiveOrderNumber": "14440",
+      "proclamationNumber": null
+    },
+    {
+      "key": "fr:2026-25588",
+      "date": "2026-12-09",
+      "publicationDate": "2026-12-15",
+      "title": "Protecting Americans From Foreign Extremism",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "executive_order",
+      "documentNumber": "2026-25588",
+      "executiveOrderNumber": "14442",
       "proclamationNumber": null
     },
     {
