@@ -1,5 +1,5 @@
 {
-  "lastDiscoveryRun": "2026-12-15T10:51:34.803321+00:00",
+  "lastDiscoveryRun": "2026-12-16T06:37:21.782088+00:00",
   "candidates": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries",
@@ -18432,9 +18432,33 @@
       "proclamationNumber": null,
       "status": "candidate",
       "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
+      "date": "2026-12-01",
+      "title": "Doral Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month",
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
+      "date": "2026-12-01",
+      "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month",
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
     }
   ],
-  "sourceArchiveCount": 1362,
-  "newCandidatesThisRun": 1,
+  "sourceArchiveCount": 1364,
+  "newCandidatesThisRun": 2,
   "lastErrors": []
 }

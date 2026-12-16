@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:51:34.803321+00:00",
-  "count": 1362,
+  "generatedAt": "2026-12-16T06:37:21.782088+00:00",
+  "count": 1364,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -15516,6 +15516,16 @@
       "proclamationNumber": null
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
+      "date": "2026-12-01",
+      "title": "Doral Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime",
       "date": "2026-12-01",
       "title": "Establishing the National Compact to Defeat Violent Crime",
@@ -15613,6 +15623,16 @@
       "date": "2026-12-01",
       "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration",
+      "date": "2026-12-01",
+      "title": "The Trump Route for International Peace and Prosperity Accords Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
