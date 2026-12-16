@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T06:37:21.782088+00:00",
-  "count": 1364,
+  "generatedAt": "2026-12-16T21:48:27.410138+00:00",
+  "count": 1365,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -15701,6 +15701,19 @@
       "kind": "executive_order",
       "documentNumber": "2026-25444",
       "executiveOrderNumber": "14441",
+      "proclamationNumber": null
+    },
+    {
+      "key": "fr:2026-25680",
+      "date": "2026-12-10",
+      "publicationDate": "2026-12-16",
+      "title": "Establishing the National Compact To Defeat Violent Crime",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+      "source": "Federal Register",
+      "sourceTier": "primary",
+      "kind": "executive_order",
+      "documentNumber": "2026-25680",
+      "executiveOrderNumber": "14443",
       "proclamationNumber": null
     }
   ],
