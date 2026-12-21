@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:49:07.939881+00:00",
-  "count": 1366,
+  "generatedAt": "2026-12-21T21:42:57.093481+00:00",
+  "count": 1365,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -12862,16 +12862,6 @@
       "datePrecision": "month"
     },
     {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/06/restoring-american-commercial-fishing-in-the-pacific",
-      "date": "2026-06-01",
-      "title": "Restoring American Commercial Fishing in the Pacific",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/06/restoring-american-commercial-fishing-in-the-pacific/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks",
       "date": "2026-06-01",
       "title": "Securing the Nation Against Advanced Cryptographic Attacks",
@@ -14354,16 +14344,6 @@
       "datePrecision": "month"
     },
     {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/09/restoring-reciprocity-in-government-procurement",
-      "date": "2026-09-01",
-      "title": "Restoring Reciprocity in Government Procurement",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/09/restoring-reciprocity-in-government-procurement/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/09/restriction-on-entry-of-certain-nonimmigrant-workers-faad",
       "date": "2026-09-01",
       "title": "Restriction on Entry of Certain Nonimmigrant Workers",
@@ -15514,6 +15494,16 @@
       "documentNumber": "2026-24615",
       "executiveOrderNumber": null,
       "proclamationNumber": null
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states",
+      "date": "2026-12-01",
+      "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
     },
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
