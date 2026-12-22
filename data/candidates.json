@@ -1,5 +1,5 @@
 {
-  "lastDiscoveryRun": "2026-12-21T21:42:57.093481+00:00",
+  "lastDiscoveryRun": "2026-12-22T19:56:25.231114+00:00",
   "candidates": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries",
@@ -18500,7 +18500,7 @@
       "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
     }
   ],
-  "sourceArchiveCount": 1365,
-  "newCandidatesThisRun": 1,
+  "sourceArchiveCount": 1367,
+  "newCandidatesThisRun": 0,
   "lastErrors": []
 }

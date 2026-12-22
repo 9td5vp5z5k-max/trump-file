@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T21:42:57.093481+00:00",
-  "count": 1365,
+  "generatedAt": "2026-12-22T19:56:25.231114+00:00",
+  "count": 1367,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -12862,6 +12862,16 @@
       "datePrecision": "month"
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/06/restoring-american-commercial-fishing-in-the-pacific",
+      "date": "2026-06-01",
+      "title": "Restoring American Commercial Fishing in the Pacific",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/06/restoring-american-commercial-fishing-in-the-pacific/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks",
       "date": "2026-06-01",
       "title": "Securing the Nation Against Advanced Cryptographic Attacks",
@@ -14338,6 +14348,16 @@
       "date": "2026-09-01",
       "title": "Reinvigorating America’s Hunting Heritage",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/09/reinvigorating-americas-hunting-heritage/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/09/restoring-reciprocity-in-government-procurement",
+      "date": "2026-09-01",
+      "title": "Restoring Reciprocity in Government Procurement",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/09/restoring-reciprocity-in-government-procurement/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
