@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T19:37:49.324949+00:00",
-  "count": 1367,
+  "generatedAt": "2026-12-24T19:33:20.069797+00:00",
+  "count": 1369,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -2969,16 +2969,6 @@
       "date": "2025-03-01",
       "title": "Greek Independence Day: A National Day of Celebration of Greek and American Democracy, 2025",
       "url": "https://www.whitehouse.gov/presidential-actions/2025/03/greek-independence-day-a-national-day-of-celebration-of-greek-and-american-democracy-2025/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/03/honoring-jocelyn-nungaray",
-      "date": "2025-03-01",
-      "title": "Honoring Jocelyn Nungaray",
-      "url": "https://www.whitehouse.gov/presidential-actions/2025/03/honoring-jocelyn-nungaray/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
@@ -15526,6 +15516,16 @@
       "datePrecision": "month"
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research",
+      "date": "2026-12-01",
+      "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration",
       "date": "2026-12-01",
       "title": "Doral Declaration",
@@ -15576,6 +15576,16 @@
       "datePrecision": "month"
     },
     {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program",
+      "date": "2026-12-01",
+      "title": "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
       "key": "fr:2026-24970",
       "date": "2026-12-01",
       "publicationDate": "2026-12-08",
@@ -15593,6 +15603,16 @@
       "date": "2026-12-01",
       "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs",
+      "date": "2026-12-01",
+      "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
