@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T19:33:20.069797+00:00",
-  "count": 1369,
+  "generatedAt": "2026-12-25T19:21:07.719929+00:00",
+  "count": 1370,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -2969,6 +2969,16 @@
       "date": "2025-03-01",
       "title": "Greek Independence Day: A National Day of Celebration of Greek and American Democracy, 2025",
       "url": "https://www.whitehouse.gov/presidential-actions/2025/03/greek-independence-day-a-national-day-of-celebration-of-greek-and-american-democracy-2025/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/03/honoring-jocelyn-nungaray",
+      "date": "2025-03-01",
+      "title": "Honoring Jocelyn Nungaray",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/03/honoring-jocelyn-nungaray/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
