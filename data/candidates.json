@@ -1,5 +1,5 @@
 {
-  "lastDiscoveryRun": "2026-12-29T20:49:33.612241+00:00",
+  "lastDiscoveryRun": "2026-12-30T23:58:59.512148+00:00",
   "candidates": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/02/continuing-the-suspension-of-duty-free-de-minimis-treatment-for-all-countries",
@@ -18534,9 +18534,21 @@
       "datePrecision": "month",
       "status": "candidate",
       "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
+      "date": "2026-12-01",
+      "title": "Joint Declaration by the Shield of the Americas on Cuba",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month",
+      "status": "candidate",
+      "editorialNote": "Primary source discovered automatically. Review relevance, context, and corroboration before publishing as a verified/satirical archive entry."
     }
   ],
-  "sourceArchiveCount": 1370,
-  "newCandidatesThisRun": 0,
+  "sourceArchiveCount": 1369,
+  "newCandidatesThisRun": 1,
   "lastErrors": []
 }

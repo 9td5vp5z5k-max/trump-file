@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T20:49:33.612241+00:00",
-  "count": 1370,
+  "generatedAt": "2026-12-30T23:58:59.512148+00:00",
+  "count": 1369,
   "records": [
     {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/01/additional-measures-to-combat-anti-semitism",
@@ -8803,16 +8803,6 @@
       "datePrecision": "month"
     },
     {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/10/adjusting-imports-of-medium-and-heavy-duty-vehicles-medium-and-heavy-duty-vehicle-parts-and-buses-into-the-united-states",
-      "date": "2025-10-01",
-      "title": "Adjusting Imports Of Medium- And Heavy-Duty Vehicles, Medium- And Heavy-Duty Vehicle Parts, And Buses Into The United States",
-      "url": "https://www.whitehouse.gov/presidential-actions/2025/10/adjusting-imports-of-medium-and-heavy-duty-vehicles-medium-and-heavy-duty-vehicle-parts-and-buses-into-the-united-states/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
       "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/10/columbus-day-2025",
       "date": "2025-10-01",
       "title": "Columbus Day, 2025",
@@ -9255,16 +9245,6 @@
       "date": "2025-11-01",
       "title": "Anti-Communism Week, 2025",
       "url": "https://www.whitehouse.gov/presidential-actions/2025/11/anti-communism-week-2025/",
-      "source": "White House Presidential Actions",
-      "sourceTier": "primary",
-      "kind": "presidential_action",
-      "datePrecision": "month"
-    },
-    {
-      "key": "wh:https://www.whitehouse.gov/presidential-actions/2025/11/designation-of-certain-muslim-brotherhood-chapters-as-foreign-terrorist-organizations-and-specially-designated-global-terrorists",
-      "date": "2025-11-01",
-      "title": "Designation of Certain Muslim Brotherhood Chapters as Foreign Terrorist Organizations and Specially Designated Global Terrorists",
-      "url": "https://www.whitehouse.gov/presidential-actions/2025/11/designation-of-certain-muslim-brotherhood-chapters-as-foreign-terrorist-organizations-and-specially-designated-global-terrorists/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
@@ -15550,6 +15530,16 @@
       "date": "2026-12-01",
       "title": "Establishing the National Compact to Defeat Violent Crime",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+      "source": "White House Presidential Actions",
+      "sourceTier": "primary",
+      "kind": "presidential_action",
+      "datePrecision": "month"
+    },
+    {
+      "key": "wh:https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba",
+      "date": "2026-12-01",
+      "title": "Joint Declaration by the Shield of the Americas on Cuba",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
       "source": "White House Presidential Actions",
       "sourceTier": "primary",
       "kind": "presidential_action",
